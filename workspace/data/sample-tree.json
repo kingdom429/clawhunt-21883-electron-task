@@ -1,0 +1,56 @@
+[
+  {
+    "path": "docs/notes.txt",
+    "content": "meeting notes about the invoice",
+    "mtime": 1000,
+    "size": 31
+  },
+  {
+    "path": "docs/old.txt",
+    "content": "old invoice draft",
+    "mtime": 900,
+    "size": 17
+  },
+  {
+    "path": "docs/report.txt",
+    "content": "quarterly report, no billing here",
+    "mtime": 1000,
+    "size": 33
+  },
+  {
+    "path": "src/main.js",
+    "content": "// electron main process\ncreateWindow()",
+    "mtime": 1000,
+    "size": 39
+  },
+  {
+    "path": "src/search.js",
+    "content": "function search(q){ return q }",
+    "mtime": 1000,
+    "size": 30
+  },
+  {
+    "path": "photos/cat.txt",
+    "content": "a photo of a cat",
+    "mtime": 1000,
+    "size": 16
+  },
+  {
+    "path": "photos/dog.txt",
+    "content": "a photo of a dog",
+    "mtime": 1000,
+    "size": 16
+  },
+  {
+    "path": "music/song.txt",
+    "content": "la la la",
+    "mtime": 1000,
+    "size": 8
+  },
+  {
+    "path": "docs/invoice-2026.txt",
+    "content": "invoice total 42",
+    "mtime": 1000,
+    "size": 16
+  }
+]
